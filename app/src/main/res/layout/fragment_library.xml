@@ -1,0 +1,91 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <include layout="@layout/home_header" />
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+        <!-- Welcome Text -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome back, Bunny!"
+            android:textSize="16sp"
+            android:textColor="#222"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="What do you want to read today?"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:textColor="#222"
+            android:paddingBottom="20dp" />
+
+        <!-- Row for Top Picks (Grid) -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Top Picks"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#222"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/top_picks_recycler"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:paddingBottom="12dp"
+            android:clipToPadding="false" />
+
+        <!-- Row for New Arrivals -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="New Arrivals"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#222"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/new_arrivals_recycler"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="200dp"
+            android:clipToPadding="false" />
+
+        <!-- Row for Fiction For You -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fiction For You"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#222"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/fiction_for_you_recycler"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="200dp"
+            android:clipToPadding="false" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

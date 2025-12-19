@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">YourAppName</string>
+
+    <!-- Your other strings -->
+
+    <string-array name="languages">
+        <item>English</item>
+        <item>བོད</item>
+    </string-array>
+</resources>
+

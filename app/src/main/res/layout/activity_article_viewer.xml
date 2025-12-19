@@ -1,0 +1,131 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="#FFF"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingBottom="24dp">
+
+    <!-- Top Bar -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/back_btn"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_arrow_back"
+            android:tint="#222"/>
+        <ImageView
+            android:id="@+id/bookmark_btn"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_bookmark"
+            android:tint="#222"
+            android:layout_alignParentEnd="true"/>
+    </RelativeLayout>
+
+    <!-- Title and author -->
+    <TextView
+        android:id="@+id/article_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Article Title"
+        android:textStyle="bold"
+        android:textColor="#222"
+        android:textSize="25sp"
+        android:gravity="center_horizontal"
+        android:paddingTop="10dp"
+        android:paddingBottom="6dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingBottom="8dp">
+        <Button
+            android:id="@+id/well_grounded_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Well Grounded"
+            android:background="@drawable/compliment_box_bg"
+            android:textColor="#222"
+            android:layout_marginEnd="18dp"/>
+        <ImageView
+            android:id="@+id/article_avatar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/sample_avatar"
+            android:layout_marginEnd="6dp"/>
+        <TextView
+            android:id="@+id/article_author"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Author"
+            android:textColor="#222"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+    <!-- Article full content area -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <TextView
+            android:id="@+id/article_body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#F2F1F1"
+            android:textSize="19sp"
+            android:textColor="#777"
+            android:lineSpacingExtra="4dp"
+            android:padding="18dp"/>
+    </ScrollView>
+    <Button
+        android:id="@+id/summarize_btn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Summarize"
+        android:layout_margin="16dp"
+        android:backgroundTint="#FF6200EE"
+        android:textColor="#FFF" />
+
+    <TextView
+        android:id="@+id/article_summary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#444"
+        android:padding="16dp"
+        android:textSize="16sp"
+        android:visibility="gone"
+        android:background="#EFEFEF"
+        android:text="Summary will appear here" />
+    <!-- Font size bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="4dp"
+        android:background="#FFF">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Font Size"
+            android:textColor="#333"
+            android:paddingStart="16dp"
+            android:paddingTop="8dp"
+            android:textSize="16sp"/>
+        <SeekBar
+            android:id="@+id/font_size_seek"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:min="14"
+            android:max="28"
+            android:progress="19"/>
+    </LinearLayout>
+</LinearLayout>

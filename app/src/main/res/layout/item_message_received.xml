@@ -1,0 +1,32 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingVertical="6dp"
+    android:paddingHorizontal="10dp"
+    android:gravity="start">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/msg_received_bg"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/message_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Message"
+            android:textColor="#222"
+            android:textSize="17sp"/>
+
+        <TextView
+            android:id="@+id/message_time_received"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="12:24pm"
+            android:textColor="#888"
+            android:textSize="13sp"
+            android:gravity="end"/>
+    </LinearLayout>
+</LinearLayout>

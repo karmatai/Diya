@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F8F8">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Top Bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingTop="8dp">
+
+            <ImageView
+                android:id="@+id/back_arrow"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ic_arrow_back"
+                android:contentDescription="Back" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <ImageView
+                android:id="@+id/bookmark_icon"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/ic_bookmark"
+                android:contentDescription="Bookmark" />
+        </LinearLayout>
+
+        <!-- Book Cover -->
+        <ImageView
+            android:id="@+id/book_cover"
+            android:layout_width="160dp"
+            android:layout_height="220dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"
+            android:scaleType="centerCrop"
+            android:background="@drawable/book_card_bg"
+            android:clipToOutline="true" />
+
+        <!-- Title & Author -->
+        <TextView
+            android:id="@+id/book_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Book Title"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:gravity="center"
+            android:paddingTop="16dp"
+            android:textColor="#222" />
+
+        <TextView
+            android:id="@+id/book_author"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Author Name"
+            android:textColor="#E7B46C"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:paddingTop="4dp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="horizontal"
+            android:paddingTop="10dp">
+
+            <RatingBar
+                android:id="@+id/book_rating_bar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:numStars="5"
+                android:stepSize="0.5"
+                android:isIndicator="true"
+                android:rating="4.0"
+                android:layout_marginEnd="6dp"
+                android:scaleX="1.0"
+                android:scaleY="1.0"
+                style="?android:attr/ratingBarStyleSmall"
+                />
+
+            <TextView
+                android:id="@+id/book_rating"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="4.0"
+                android:textSize="16sp"
+                android:textColor="#FFA726"
+                android:paddingStart="6dp"
+                android:paddingEnd="2dp"/>
+        </LinearLayout>
+
+
+        <!-- ABOUT THE AUTHOR -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About the author"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:paddingTop="24dp"
+            android:paddingBottom="4dp"
+            android:textColor="#222" />
+        <TextView
+            android:id="@+id/book_author_bio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Author description here."
+            android:textSize="14sp"
+            android:textColor="#888" />
+
+        <!-- OVERVIEW -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Overview"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:paddingTop="18dp"
+            android:paddingBottom="4dp"
+            android:textColor="#222" />
+        <TextView
+            android:id="@+id/book_overview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Short summary description here."
+            android:textSize="14sp"
+            android:textColor="#888" />
+
+        <!-- Action Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:paddingTop="18dp"
+            android:paddingBottom="30dp">
+
+            <Button
+                android:id="@+id/preview_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Read Previews"
+                android:backgroundTint="#DE6262"
+                android:textColor="#FFF"
+                android:layout_marginEnd="16dp"
+                android:radius="12dp"/>
+
+            <Button
+                android:id="@+id/buy_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Buy for ¥14.05"
+                android:backgroundTint="#222"
+                android:textColor="#FFF"
+                android:radius="12dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
